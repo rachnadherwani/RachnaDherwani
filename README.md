@@ -12,6 +12,7 @@ Code, results and write-ups live in two repos: [Epidemiology](https://github.com
 
 | Project | Language | What it shows |
 |---|---|---|
+| [NYC respiratory virus surveillance](https://github.com/rachnadherwani/Epidemiology/tree/main/nyc-respiratory-virus-surveillance) | Python | NYC Health Department data, 2023 to 2026: COVID-19, influenza and RSV seasons, borough case rates, data quality checks |
 | [Survival in advanced lung cancer](https://github.com/rachnadherwani/Biostatistics-Projects/tree/main/survival-analysis-lung-cancer) | R | Kaplan-Meier curves, log-rank test, Cox proportional hazards model and diagnostics |
 | [Alcohol, tobacco and esophageal cancer](https://github.com/rachnadherwani/Biostatistics-Projects/tree/main/case-control-esophageal-cancer) | R | Case-control analysis: odds ratios, confounding, dose-response, Mantel-Haenszel |
 | [Oswego church supper outbreak](https://github.com/rachnadherwani/Epidemiology/tree/main/oswego-outbreak-investigation) | Python | Outbreak investigation: epidemic curve, attack rates, risk ratios, identifying the vehicle |
