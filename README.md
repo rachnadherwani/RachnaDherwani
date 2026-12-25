@@ -7,8 +7,17 @@ Previously Research Specialist B at Penn Perelman and Associate Scientist at WuX
 **Skills:** R, SAS, MATLAB, Stata, NGS, PCR/ddPCR/qRT-PCR, DNA/RNA isolation
 
 ## Featured projects
-- [Epidemiology](https://github.com/rachnadherwani/Epidemiology)
-- [Biostatistics Projects](https://github.com/rachnadherwani/Biostatistics-Projects)
+
+Code, results and write-ups live in two repos: [Epidemiology](https://github.com/rachnadherwani/Epidemiology) and [Biostatistics Projects](https://github.com/rachnadherwani/Biostatistics-Projects).
+
+| Project | Language | What it shows |
+|---|---|---|
+| [Survival in advanced lung cancer](https://github.com/rachnadherwani/Biostatistics-Projects/tree/main/survival-analysis-lung-cancer) | R | Kaplan-Meier curves, log-rank test, Cox proportional hazards model and diagnostics |
+| [Alcohol, tobacco and esophageal cancer](https://github.com/rachnadherwani/Biostatistics-Projects/tree/main/case-control-esophageal-cancer) | R | Case-control analysis: odds ratios, confounding, dose-response, Mantel-Haenszel |
+| [Oswego church supper outbreak](https://github.com/rachnadherwani/Epidemiology/tree/main/oswego-outbreak-investigation) | Python | Outbreak investigation: epidemic curve, attack rates, risk ratios, identifying the vehicle |
+| [SIR model of a boarding school flu outbreak](https://github.com/rachnadherwani/Epidemiology/tree/main/sir-model-boarding-school-flu) | Python | ODE model fitting, R0 with bootstrap CIs, herd immunity and immunity scenarios |
+| [NYC borough commuting epidemic](https://github.com/rachnadherwani/Epidemiology/tree/main/netlogo-nyc-borough-commuting-epidemic) | NetLogo | Agent-based SEIR model on 2020 Census borough populations, with commuting |
+| [Philadelphia 1918 influenza](https://github.com/rachnadherwani/Epidemiology/tree/main/netlogo-philadelphia-1918-influenza) | NetLogo | Agent-based model of the 1918 Liberty Loan parade and the timing of city closures |
 
 ## Selected publications
 - Hoffman et al. Aberrant intermediate alveolar epithelial cells promote pathogenic activation of lung fibroblasts in preclinical fibrosis models. *Nature Communications*, 2025.
